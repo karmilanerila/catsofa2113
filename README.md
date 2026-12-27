@@ -1,6 +1,6 @@
 # The Stuffing Pawprints Lead to Her Tail
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-000000)](https://make.fun/c/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
+[![make.fun](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)](https://make.fun/c/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
 [![Python](https://img.shields.io/badge/python-3-3776AB)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
