@@ -1,5 +1,6 @@
 # The Stuffing Pawprints Lead to Her Tail
 
+![make.fun](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)
 ![rank](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/karmilanerila/catsofa2113/rank.svg)
 ![reward](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/karmilanerila/catsofa2113/reward.svg)
 
